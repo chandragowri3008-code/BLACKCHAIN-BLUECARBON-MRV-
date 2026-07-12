@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Blue Carbon MRV Report</h1>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Parameter</th>
+        <th>Value</th>
+    </tr>
+    <tr>
+        <td>Carbon Credits</td>
+        <td>1500</td>
+    </tr>
+    <tr>
+        <td>Project Status</td>
+        <td>Active</td>
+    </tr>
+    <tr>
+        <td>Verification</td>
+        <td>Completed</td>
+    </tr>
+</table>
+
+<br>
+
+<button onclick="location.href='index.html'">
+    Back to Home
+</button>
+
+</body>
+</html>
+<h2>Submit Blue Carbon Report</h2>
+
+<form>
+    <label>Project Name</label><br>
+    <input type="text" placeholder="Enter Project Name"><br><br>
+
+    <label>Location</label><br>
+    <input type="text" placeholder="Enter Location"><br><br>
+
+    <label>Carbon Credits</label><br>
+    <input type="number" placeholder="Enter Carbon Credits"><br><br>
+
+    <label>Status</label><br>
+    <select>
+        <option>Active</option>
+        <option>Pending</option>
+        <option>Completed</option>
+    </select><br><br>
+
+    <button type="submit">Submit Report</button>
+</form>
+
+<br>
+
+<button onclick="location.href='index.html'">Back to Home</button>
+<button onclick="submitReport()">Submit Report</button>
+
+<script src="script.js"></script>
